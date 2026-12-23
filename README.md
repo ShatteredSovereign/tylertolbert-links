@@ -1,6 +1,6 @@
 # tylertolbert-links
 
-Source for Tyler Tolbert's personal link hub, published with GitHub Pages at <https://shatteredsovereign.github.io/tylertolbert-links/>. A single static page with his headshot, signature line, a short bio, and links to LinkedIn, GitHub, X, Substack, Instagram, Bluesky, Hacker News, npm, the VS Code Marketplace, Open VSX, his four open-source repositories, and email.
+Source for Tyler Tolbert's personal link hub, published with GitHub Pages at <https://shatteredsovereign.github.io/tylertolbert-links/>. A single static page with his headshot, signature line, a short bio, and links to LinkedIn, GitHub, X, Substack, Instagram, Bluesky, Hacker News, npm, the VS Code Marketplace, Open VSX, his six open-source repositories, and email.
 
 Changes go through a branch and pull request; the published page is rebuilt from `main`.
 
@@ -24,7 +24,7 @@ To point a domain at this page after Pages is on:
    - Apex (`tylertolbert.ai`): `A` records to GitHub Pages IPs `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and `AAAA` records to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`.
    - Or `www`: a `CNAME` to `shatteredsovereign.github.io`.
 
-### Domain check (2026-12-05, RDAP / DNS only — nothing was purchased)
+### Domain check (2026-12-05, RDAP / DNS only, nothing was purchased)
 
 - **tylertolbert.com** is already registered. Registrar: Namecheap. Registered 2020-07-07, expires 2027-07-07. Nameservers: `dns1.namecheaphosting.com` / `dns2.namecheaphosting.com`. Registrant is privacy-protected, so it is not confirmed whether Tyler already owns it. Do not buy a second copy. If it is his, it can be pointed at Pages later.
 - **tylertolbert.ai** is not registered (RDAP 404, DNS NXDOMAIN). Available to buy if Tyler wants it. Do not buy without his OK.
