@@ -1,6 +1,6 @@
 # tylertolbert-links
 
-Source for Tyler Tolbert's personal link hub, published with GitHub Pages at <https://shatteredsovereign.github.io/tylertolbert-links/>. A single static page with his headshot, signature line, a short bio, and links to the Infinite Systems LLC site, LinkedIn, GitHub, X, Substack, Instagram, Bluesky, Hacker News, npm, the VS Code Marketplace, Open VSX, his six open-source repositories, and email.
+Source for Tyler Tolbert's personal link hub, published with GitHub Pages at <https://shatteredsovereign.github.io/tylertolbert-links/>. A single static page with his headshot, signature line, a short bio, and links to the Infinite Systems LLC site, LinkedIn, GitHub, X, Substack, Instagram, Bluesky, Hacker News, npm, the VS Code Marketplace, Open VSX, his open-source repositories, and email.
 
 Changes go through a branch and pull request; the published page is rebuilt from `main`.
 
